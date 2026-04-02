@@ -2,7 +2,7 @@
 
 A complete, working example of [Video.js](https://videojs.com) playing **HLS** and **DASH** adaptive streams — with automatic device detection, quality selection, and subtitle support.
 
-**[Live Demo](https://aurimarl.github.io/videojs-hls-dash-demo/)** — paste any `.m3u8` or `.mpd` URL and play it instantly.
+**[Live Demo](https://roncojhon.github.io/hls-dash-demo-player/)** — paste any `.m3u8` or `.mpd` URL and play it instantly.
 
 ## Features
 
@@ -21,7 +21,7 @@ A complete, working example of [Video.js](https://videojs.com) playing **HLS** a
 
 ### Option 1: Use the live demo
 
-Open the [GitHub Pages demo](https://aurimarl.github.io/videojs-hls-dash-demo/) and paste any HLS or DASH URL.
+Open the [live demo](https://roncojhon.github.io/hls-dash-demo-player/) and paste any HLS or DASH URL.
 
 ### Option 2: Use with your own videos
 
@@ -69,8 +69,8 @@ php -S localhost:8000
 ### Option 3: Link directly to a stream
 
 ```
-https://aurimarl.github.io/videojs-hls-dash-demo/?url=YOUR_STREAM_URL
-https://aurimarl.github.io/videojs-hls-dash-demo/?url=YOUR_STREAM_URL&format=hls
+https://roncojhon.github.io/hls-dash-demo-player/?url=YOUR_STREAM_URL
+https://roncojhon.github.io/hls-dash-demo-player/?url=YOUR_STREAM_URL&format=hls
 ```
 
 ## How It Works
