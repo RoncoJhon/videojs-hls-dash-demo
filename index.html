@@ -1125,8 +1125,8 @@
         var paramUrl = params.get('url');
         var paramFormat = params.get('format');
 
-        // Default sample stream — change this to your own hosted stream URL
-        var DEFAULT_STREAM = 'http://localhost:8000/manifest.mpd';
+        // Default sample stream — DASH/HLS Packager demo hosted on Cloudflare R2
+        var DEFAULT_STREAM = 'https://cdn.roncodev.com/demo-video/manifest.mpd';
 
         if (paramUrl) {
             urlInput.value = paramUrl;
